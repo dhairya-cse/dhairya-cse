@@ -8,6 +8,7 @@ Self hosting enthusiatst hosting the following services to save some bucks and h
 
 Also hosting some of my personal projects:
 1. [Bhairavi](https://github.com/dhairya-cse/bhairavi): A music learning application
-2. [yaml2cv](https://github.com/dhairya-cse/yaml2cv): Easy to use cv builder for a dev.
+2. [cv-app](https://github.com/dhairya-cse/cv-app): Easy to use cv builder for a dev.
+
 
 Find and print my CV on [cv.jinsil.me](https://cv.jinsil.me)
